@@ -1,0 +1,21 @@
+# OS / IDE
+.DS_Store
+__MACOSX/
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Large/generated files
+runs/
+webcam_captures/
+webcam_videos/
+*.avi
+
+# Optional: ignore raw datasets if you add them locally
+dataset/
+Traffic Cihan.v1i.yolov8/

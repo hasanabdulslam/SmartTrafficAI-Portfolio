@@ -1,0 +1,13 @@
+train: "D:/26TraficProjects/TraficProjects/Traffic Cihan.v1i.yolov8/train/images"
+val: "D:/26TraficProjects/TraficProjects/Traffic Cihan.v1i.yolov8/valid/images"
+test: "D:/26TraficProjects/TraficProjects/Traffic Cihan.v1i.yolov8/test/images"
+
+nc: 3
+names: ['AmbulanceCar', 'NormalCar', 'PoliceCar']
+
+roboflow:
+  workspace: s-iky37
+  project: traffic-cihan
+  version: 1
+  license: Public Domain
+  url: https://universe.roboflow.com/s-iky37/traffic-cihan/dataset/1
